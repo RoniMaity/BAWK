@@ -1,0 +1,172 @@
+/* Updated to match website's dark theme */
+.login-page .form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 8px 32px 0 rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    width: 450px;
+    border-radius: 20px;
+    font-family: var(--font-body);
+    transition: all 0.3s var(--ease-smooth);
+}
+
+.login-page .form:hover {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 40px 0 rgba(255, 255, 255, 0.15);
+}
+
+.login-page ::placeholder {
+    font-family: var(--font-body);
+    color: var(--text-muted);
+}
+
+.login-page .form button {
+    align-self: flex-end;
+}
+
+.login-page .flex-column>label {
+    color: var(--text-main);
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.login-page .inputForm {
+    border: 1.5px solid var(--glass-border);
+    border-radius: 10px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    transition: 0.2s ease-in-out;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.login-page .inputForm svg {
+    fill: var(--text-muted);
+}
+
+.login-page .input {
+    margin-left: 10px;
+    border-radius: 10px;
+    border: none;
+    width: 100%;
+    height: 100%;
+    padding: 0 10px;
+    background: transparent;
+    color: var(--text-main);
+}
+
+.login-page .input:focus {
+    outline: none;
+}
+
+.login-page .inputForm:focus-within {
+    border: 1.5px solid var(--accent-primary);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.login-page .flex-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.login-page .flex-row>div>label {
+    font-size: 14px;
+    color: var(--text-muted);
+    font-weight: 400;
+}
+
+.login-page .span {
+    font-size: 14px;
+    margin-left: 5px;
+    color: var(--text-main);
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.login-page .span:hover {
+    color: var(--accent-primary);
+    text-decoration: underline;
+}
+
+.login-page .button-submit {
+    position: relative;
+    display: inline-block;
+    padding: 15px 30px;
+    text-align: center;
+    letter-spacing: 1px;
+    text-decoration: none;
+    background: var(--accent-primary);
+    transition: all 0.3s var(--ease-smooth);
+    border: 2px solid var(--accent-primary);
+    border-radius: 10px;
+    margin: 20px 0 10px 0;
+    color: #000;
+    font-size: 15px;
+    font-weight: 600;
+    height: 50px;
+    width: 100%;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.login-page .button-submit:hover {
+    background: transparent;
+    color: var(--accent-primary);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.2);
+}
+
+.login-page .button-submit:active {
+    transform: translateY(0);
+}
+
+.login-page .button-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.login-page .p {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.login-page .btn {
+    margin-top: 10px;
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    gap: 10px;
+    border: 1px solid var(--glass-border);
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-main);
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.login-page .btn:hover {
+    border: 1px solid var(--accent-primary);
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+.login-page .btn:active {
+    transform: translateY(0);
+}
